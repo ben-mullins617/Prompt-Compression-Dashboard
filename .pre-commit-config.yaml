@@ -1,0 +1,15 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.12.5
+    hooks:
+      - id: ruff-format
+        files: ^data-generation/
+
+  - repo: local
+    hooks:
+      - id: prettier
+        name: prettier
+        entry: npx --no-install --prefix frontend prettier --write
+        language: system
+        files: ^frontend/.*\.(css|html|js|json)$
+        exclude: ^frontend/(dist|node_modules|test-results)/

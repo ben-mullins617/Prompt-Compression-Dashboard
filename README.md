@@ -6,6 +6,20 @@ This repository is split into two independent sections:
 - [`data-generation/`](data-generation/) is reserved for the future data
   generation pipeline and is currently empty.
 
+## Development setup
+
+Install the development dependencies and enable the formatting hook:
+
+```sh
+python -m pip install -r data-generation/requirements-dev.txt
+npm --prefix frontend install
+pre-commit install
+```
+
+The hook formats staged Python files with Ruff and frontend JavaScript, CSS,
+HTML, and JSON files with Prettier. Run it across the repository at any time
+with `pre-commit run --all-files`.
+
 ## Frontend
 
 Install, run, build, and test the visualization from the frontend directory:

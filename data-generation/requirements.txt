@@ -1,0 +1,6 @@
+accelerate>=1.10,<2
+datasets>=4.0,<5
+huggingface-hub>=0.34,<2
+safetensors>=0.5,<1
+torch>=2.7,<3
+transformers>=5.5,<6
